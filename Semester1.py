@@ -173,7 +173,7 @@ while True:
                 print(f"Natural 20! Double Damage! You deal {dmg} damage. Enemy HP: {max(0, enemy['HP'])}")
                 time.sleep(3)
             elif d20 == 1:
-                print("Natural 1... Critical miss. You don't deal any damage. Enemy HP: {max(0, hero['HP'])}")
+                print(f"Natural 1... Critical miss. You don't deal any damage. Enemy HP: {max(0, enemy['HP'])}")
                 time.sleep(3)
             else:
                 hitpoint1 = d20 + hero['AtkMod']
